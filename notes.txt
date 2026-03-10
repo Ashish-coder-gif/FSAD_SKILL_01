@@ -1,1 +1,2 @@
 This is my project notes file
+Bug fix applied here
